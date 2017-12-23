@@ -1,0 +1,25 @@
+Welcome to the CryptoCoyns Day Trading Method wiki!
+
+Getting Started Guide:
+
+1. Purchase a Profit Trailer License here:
+
+https://profittrailer.io/pt/CryptoCoyns/
+
+2. Download the latest release of ProfitTrailer.zip from here:
+
+https://github.com/taniman/profit-trailer/releases
+
+3. Read the Profit Trailer setup guide to get the bot setup and for an explanation of all the available properties available for the bot:
+
+https://github.com/taniman/profit-trailer/wiki/
+
+4. Ensure the bot is working correctly by entering the following url into your web browser:
+
+http://localhost:8081/monitoring
+
+5. Once the bot is up and running download the latest release of the CryptoCoyns Day Trading Method here:
+
+https://github.com/cryptocoyns/daytradingmethod/releases
+
+6. Follow the installation instructions in the release description.
