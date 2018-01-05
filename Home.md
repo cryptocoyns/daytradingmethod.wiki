@@ -10,9 +10,9 @@ https://profittrailer.io/pt/CryptoCoyns/
 
 https://github.com/taniman/profit-trailer/releases
 
-3. Read the Profit Trailer setup guide to get the bot setup and for an explanation of all the available properties available for the bot:
+3. Read the Profit Trailer setup guide to get the bot setup
 
-https://github.com/taniman/profit-trailer/wiki/
+https://wiki.profittrailer.io/doku.php/instructions
 
 4. Ensure the bot is working correctly by entering the following url into your web browser:
 
@@ -23,3 +23,9 @@ http://localhost:8081/monitoring
 https://github.com/cryptocoyns/daytradingmethod/releases
 
 6. Follow the installation instructions in the release description.
+
+7. For an explanation of all the available properties available for the bot:
+
+https://wiki.profittrailer.io/doku.php
+
+Enjoy :-)
