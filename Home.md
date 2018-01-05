@@ -4,7 +4,7 @@ Getting Started Guide:
 
 1. Purchase a Profit Trailer License here:
 
-https://profittrailer.io/pt/CryptoCoyns/
+https://profittrailer.com/pt/CryptoCoyns/
 
 2. Download the latest release of ProfitTrailer.zip from here:
 
