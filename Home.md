@@ -18,9 +18,9 @@ https://wiki.profittrailer.io/doku.php/instructions
 
 http://localhost:8081/monitoring
 
-5. Once the bot is up and running download the latest release of the CryptoCoyns Day Trading Method here:
+5. Once the bot is up and running join our community on discord and download the latest release of the CryptoCoyns Day Trading Method here:
 
-https://github.com/cryptocoyns/daytradingmethod/releases
+https://discord.gg/t8ymzAb
 
 6. Follow the installation instructions in the release description.
 
